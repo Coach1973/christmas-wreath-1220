@@ -1,0 +1,84 @@
+{
+ "edm": [
+  {
+   "bytes": 473355,
+   "file": "edm/edm-vertical.webp",
+   "note": "直式 EDM，QR Code 以整數倍率繪製，掃碼指向本頁網址",
+   "size": "1080x1920"
+  },
+  {
+   "bytes": 534580,
+   "file": "edm/edm-horizontal.webp",
+   "note": "橫式 EDM，同步為網頁 og:image，QR Code 以整數倍率繪製，掃碼指向本頁網址",
+   "size": "1920x1080"
+  }
+ ],
+ "generated": 3,
+ "images": [
+  {
+   "alt": "真花聖誕花圈成品，松枝、松果、棉花、肉桂與乾橙片裝飾",
+   "bytes": 144284,
+   "file": "images/IMG-001.webp",
+   "section": "開場主視覺、EDM 主圖",
+   "size": "744x745",
+   "slot": "IMG-001",
+   "source": "教練提供的聖誕花圈 EDM 原圖，僅裁出花圈本體，舊版日期與尺寸字樣已全部裁掉",
+   "type": "真實照片（裁切）"
+  },
+  {
+   "alt": "瀞文老師本人照片，明星造型師",
+   "bytes": 20212,
+   "file": "images/IMG-002.webp",
+   "section": "講師介紹：瀞文",
+   "size": "458x640",
+   "slot": "IMG-002",
+   "source": "教練提供的瀞文海報右側本人照裁切，臉與頭頂完整，海報文字已全部裁掉",
+   "type": "真實照片（裁切）"
+  },
+  {
+   "alt": "江宜倫老師演出的音樂舞台，合唱團階梯與燈光",
+   "bytes": 57854,
+   "file": "images/IMG-003.webp",
+   "section": "講師介紹：江宜倫",
+   "size": "1000x667",
+   "slot": "IMG-003",
+   "source": "江宜倫個人頁 https://event.bymyway.com/curated/jiang-yilun/images/jiang-yilun-1.webp ，該頁唯一一張圖片，為合唱舞台情境照，並非本人肖像，頁面與 EDM 皆以音樂舞台情境呈現，未冒充為本人照",
+   "type": "真實照片（轉檔）"
+  },
+  {
+   "alt": "一群人在聖誕樹與燭光旁拿著歌譜開心合唱",
+   "bytes": 101618,
+   "file": "images/IMG-004.webp",
+   "section": "課程流程 14:00-15:00 學唱聖誕歌",
+   "size": "1000x667",
+   "slot": "IMG-004",
+   "source": "AI 生成，見 prompts.html",
+   "type": "AI 概念圖"
+  },
+  {
+   "alt": "雙手在木桌上編織新鮮松枝花圈，旁邊有松果、棉花、肉桂與乾橙片",
+   "bytes": 89956,
+   "file": "images/IMG-005.webp",
+   "section": "你會帶走什麼",
+   "size": "1000x667",
+   "slot": "IMG-005",
+   "source": "AI 生成，見 prompts.html",
+   "type": "AI 概念圖"
+  },
+  {
+   "alt": "學員開心舉起親手完成的聖誕花圈展示，桌上擺滿花圈與燭光",
+   "bytes": 133796,
+   "file": "images/IMG-006.webp",
+   "section": "課程流程 16:30-17:00 作品展示及歡唱",
+   "size": "1000x667",
+   "slot": "IMG-006",
+   "source": "AI 生成，見 prompts.html",
+   "type": "AI 概念圖"
+  }
+ ],
+ "page": "christmas-wreath-1220",
+ "real_photos": 3,
+ "regenerated": 0,
+ "total_images": 6,
+ "url": "https://event.bymyway.com/curated/christmas-wreath-1220/"
+}
